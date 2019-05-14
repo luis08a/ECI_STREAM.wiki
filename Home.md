@@ -12,6 +12,6 @@ In this project we want to create a new educational tool which allows its users 
 
 ## Diagrams
 
-![Deply Diagram](/images/Deploy%20Diagram.png)
+![Deply Diagram](https://github.com/luis08a/ECI_STREAM/blob/master/images/Deploy%20Diagram.png)
 
-![Component Diagram](Component%20Diagram.png)
+![Component Diagram](https://github.com/luis08a/ECI_STREAM/blob/master/images/Component%20Diagram.png)
