@@ -1,0 +1,11 @@
+Welcome to the ECI_STREAM wiki!
+
+### Team:
+| Name | Role |
+|--|--|
+| Luis Moreno | Developer Backend |
+| Nicolas Cardenas | Developer Frondend |
+| Andres Villamil | Developer Backend |
+
+### ECI Stream:
+In this project we want to create a new educational tool which allows its users to share information in real time via streaming, where there is a teacher that has a role as a leader which can share its screen as the main screen for the members of the stream (students), and everybody in the stream can choose from a pool the screen of another member as a secondary, this would be divided in private or public streams where the private would have password, or a free entry.
